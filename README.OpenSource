@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "minigbm",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "3018207f4d89395cc271278fb9a6558b660885f5",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromiumos/platform/minigbm.git@3018207f4d89395cc271278fb9a6558b660885f5",
+        "Description": "第三方软件minigbm，Chrome OS图形缓冲区分配器"
+    }
+]
